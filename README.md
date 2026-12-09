@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ Harish S
-### Cybersecurity Enthusiast | Python Developer | Innovation Engineer
+###  Innovation Engineer | Cybersecurity Enthusiast | Python Developer 
 
 <p align="center">
   <em>Engineering practical solutions across cybersecurity, network analysis, embedded systems, and AI-powered computer vision.</em>
